@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chitrank Maheshwari | Chartered Accountant, FP&amp;A</title>
+<meta name="description" content="Chitrank Maheshwari is a Chartered Accountant working in financial planning and analysis.">
+<meta property="og:title" content="Chitrank Maheshwari">
+<meta property="og:description" content="Chartered Accountant, financial planning and analysis">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23143a30'/%3E%3Cpath d='M7 9h18M7 20h18M7 24h18' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text&family=Libre+Franklin:wght@400;500;600&display=swap">
+<style>
+/* EDITING: everything still to be filled in is wrapped in <mark>[...]</mark>.
+   Replace the whole <mark>...</mark>, tags included, with your own text.
+   Visitors do not see an entry until all its marks are replaced.
+   To see the unfilled entries, add ?draft to the end of the page address. */
+[hidden] { display: none !important; }
+:root {
+  --green: #143a30;
+  --green-soft: #b9cfc5;
+  --green-mid: #7fb8a0;
+  --ink: #18231f;
+  --muted: #56645e;
+  --rule: #cfd8d3;
+  --paper: #ffffff;
+  --display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --serif: "Libre Caslon Text", Georgia, serif;
+  --sans: "Libre Franklin", "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.65 var(--sans); }
+h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3 { font-weight: 400; text-wrap: balance; }
+a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+mark { background: #fbf1c9; color: #4d3f0a; padding: .05em .25em; }
+.wrap { width: min(1160px, 100% - 3rem); margin-inline: auto; }
+
+/* Opening */
+.top { background: var(--green); color: #fff; }
+.bar { display: flex; justify-content: flex-end; padding-block: 1.75rem; }
+.bar ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-size: .9375rem; }
+.bar a { display: inline-block; padding-block: .35rem; text-decoration: none; }
+.bar a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem 5rem; align-items: end; padding-block: 3.5rem 5rem; }
+h1 { font: 400 clamp(3.25rem, 7.4vw, 6rem)/1 var(--display); letter-spacing: -.015em; }
+.role { margin-top: 1.75rem; font: 400 1.3rem/1.45 var(--serif); }
+.lead { margin-top: 1.25rem; max-width: 46ch; color: var(--green-soft); }
+
+/* Budget-to-actual bridge */
+.bridge svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bridge text { font: 500 16px var(--sans); fill: #fff; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.bridge .name { fill: var(--green-soft); font-weight: 400; }
+.total { fill: #fff; }
+.fav { fill: var(--green-mid); }
+.adv { fill: var(--green); stroke: var(--green-mid); stroke-width: 2; }
+.link { stroke: var(--green-soft); stroke-opacity: .6; stroke-dasharray: 2 4; }
+.base { stroke: var(--green-soft); }
+.hit { fill: transparent; }
+.step { cursor: default; outline: none; }
+.step:focus-visible .hit { stroke: #fff; stroke-width: 2; }
+.bridge.active .step:not(.on) { opacity: .4; }
+.step { transition: opacity .15s; }
+figcaption { margin-top: 1rem; min-height: 4.8em; font-size: .9375rem; line-height: 1.6; color: var(--green-soft); }
+
+/* Sections */
+section { padding-block: 4.5rem; }
+section > .wrap { display: grid; grid-template-columns: 15rem 1fr; gap: 1.5rem 5rem; }
+section + section > .wrap { position: relative; }
+section + section > .wrap::before { content: ""; position: absolute; top: -4.5rem; left: 0; right: 0; border-top: 1px solid var(--rule); }
+h2 { font: 400 2rem/1.2 var(--serif); color: var(--green); }
+h3 { font: 400 1.25rem/1.4 var(--serif); }
+.prose { max-width: 62ch; }
+.prose p + p { margin-top: 1.1rem; }
+.prose p:first-child { font: 400 1.4rem/1.55 var(--serif); }
+.skills { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 3.5rem; }
+.skills p, .job li, .case dd { color: var(--muted); }
+.skills p { margin-top: .4rem; }
+.job { display: grid; grid-template-columns: 1fr auto; gap: .2rem 2rem; padding-block: 1.75rem; border-top: 1px solid var(--rule); }
+.job:first-child { padding-top: 0; border-top: 0; }
+.job .when { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.job .org { grid-column: 1 / -1; }
+.job ul { grid-column: 1 / -1; margin-top: .75rem; max-width: 65ch; }
+.job li + li { margin-top: .4rem; }
+.case + .case { margin-top: 3rem; }
+.case dl { display: grid; grid-template-columns: 7rem 1fr; gap: .5rem 1.5rem; margin-top: .9rem; max-width: 70ch; }
+.case dt { font-weight: 600; }
+.creds { width: 100%; border-collapse: collapse; }
+.creds th, .creds td { padding: .9rem 0; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); font-weight: 400; }
+.creds tr:first-child > * { border-top: 0; padding-top: 0; }
+.creds th { font-family: var(--serif); padding-right: 2rem; }
+.creds td:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Close: single rule above, double rule below, as under a final total */
+.contact { background: var(--green); color: #fff; }
+.contact h2 { color: #fff; font: 400 clamp(2.25rem, 4.5vw, 3.5rem)/1.1 var(--display); }
+.contact .wrap { display: block; }
+.contact .wrap::before { display: none; }
+.lines { margin-top: 2.5rem; border-top: 1px solid #fff; border-bottom: 4px double #fff; }
+.lines div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-block: 1rem; }
+.lines div + div { border-top: 1px solid rgb(255 255 255 / .22); }
+.lines dt { color: var(--green-soft); }
+.contact small { display: block; margin-top: 2rem; font-size: .875rem; color: var(--green-soft); }
+
+@media (max-width: 860px) {
+  .hero, section > .wrap { grid-template-columns: 1fr; }
+  .hero { padding-block: 2rem 3.5rem; }
+  section { padding-block: 3.25rem; }
+  section + section > .wrap::before { top: -3.25rem; }
+  .bar { justify-content: flex-start; padding-block: 1.25rem; }
+  .bar ul { column-gap: 1.35rem; }
+}
+@media (max-width: 560px) {
+  .skills, .case dl, .job { grid-template-columns: 1fr; }
+  .case dd + dt { margin-top: .5rem; }
+  .bridge text { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .step { transition: none; } }
+@media print { .bar, .bridge { display: none; } .top, .contact { background: none; color: #000; } .lead, .contact small, .lines dt { color: #333; } .contact h2 { color: #000; } .lines { border-color: #000; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap bar" aria-label="Sections">
+    <ul>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="wrap hero">
+    <div>
+      <h1>Chitrank Maheshwari</h1>
+      <p class="role">Chartered Accountant<br>Financial planning and analysis</p>
+      <p class="lead">I work on the distance between plan and actual: what moved, why it moved, and what the business should do next.</p>
+    </div>
+    <figure class="bridge" id="bridge">
+      <svg viewBox="0 0 500 322" role="group" aria-label="Example budget-to-actual bridge, illustrative figures">
+        <g class="step" tabindex="0" role="img" aria-label="Budget: 40" data-note="Budget: the plan everyone agreed to, and the assumptions beneath it.">
+          <rect class="hit" x="-4" y="16" width="76" height="304"/><rect class="total" x="8" y="130" width="52" height="160"/>
+          <text x="34" y="120">40</text><text class="name" x="34" y="312">Budget</text></g>
+        <g class="step" tabindex="0" role="img" aria-label="Volume: plus 14" data-note="Volume: how much of the change came from selling more, or less, than planned.">
+          <rect class="hit" x="82" y="16" width="76" height="304"/><rect class="fav" x="94" y="74" width="52" height="56"/>
+          <text x="120" y="64">14</text><text class="name" x="120" y="312">Volume</text></g>
+        <g class="step" tabindex="0" role="img" aria-label="Price: plus 8" data-note="Price: the effect of rate and mix, kept separate from volume.">
+          <rect class="hit" x="168" y="16" width="76" height="304"/><rect class="fav" x="180" y="42" width="52" height="32"/>
+          <text x="206" y="32">8</text><text class="name" x="206" y="312">Price</text></g>
+        <g class="step" tabindex="0" role="img" aria-label="Costs: minus 11" data-note="Costs: spend above plan, split into timing, one-off and recurring.">
+          <rect class="hit" x="254" y="16" width="76" height="304"/><rect class="adv" x="267" y="43" width="50" height="42"/>
+          <text x="292" y="32">(11)</text><text class="name" x="292" y="312">Costs</text></g>
+        <g class="step" tabindex="0" role="img" aria-label="Foreign exchange: minus 4" data-note="FX: currency movement, isolated so it does not hide performance.">
+          <rect class="hit" x="340" y="16" width="76" height="304"/><rect class="adv" x="353" y="87" width="50" height="14"/>
+          <text x="378" y="76">(4)</text><text class="name" x="378" y="312">FX</text></g>
+        <g class="step" tabindex="0" role="img" aria-label="Actual: 47" data-note="Actual: the result, with every step from plan accounted for.">
+          <rect class="hit" x="426" y="16" width="76" height="304"/><rect class="total" x="438" y="102" width="52" height="188"/>
+          <text x="464" y="92">47</text><text class="name" x="464" y="312">Actual</text></g>
+        <g aria-hidden="true">
+          <path class="link" d="M60 130H94M146 74H180M232 42H266M318 86H352M404 102H438"/>
+          <path class="base" d="M0 290H500"/>
+        </g>
+      </svg>
+      <figcaption id="note" aria-live="polite">A budget-to-actual bridge, with illustrative figures. Solid steps are favourable; outlined steps are adverse. Select a step to see what it explains.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section id="profile">
+    <div class="wrap">
+      <h2>Profile</h2>
+      <div class="prose">
+        <p>I am a Chartered Accountant working in financial planning and analysis.</p>
+        <p>I have <mark>[number]</mark> years of experience in <mark>[industry or industries]</mark>.</p>
+        <p><mark>[Two or three sentences: what you are responsible for today, who relies on your work, and the kind of problem you are known for solving.]</mark></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <div class="wrap">
+      <h2>Expertise</h2>
+      <!-- Remove any area that does not apply to you. -->
+      <div class="skills">
+        <div><h3>Budgeting and forecasting</h3><p>Annual plans and rolling forecasts built on drivers the business recognises.</p></div>
+        <div><h3>Variance analysis</h3><p>Separating volume, price, cost and timing, so the discussion starts from causes.</p></div>
+        <div><h3>Management reporting</h3><p>Monthly reporting that leads with the message and keeps the detail within reach.</p></div>
+        <div><h3>Financial modelling</h3><p>Scenario and investment models that another analyst can open, follow and test.</p></div>
+        <div><h3>Business partnering</h3><p>Working with budget owners before decisions are made, as well as after.</p></div>
+        <div><h3>Accounting and controls</h3><p>A Chartered Accountant’s grounding in standards, reconciliation and audit trail.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol>
+        <li class="job">
+          <h3><mark>[Current job title]</mark></h3><span class="when"><mark>[Year]</mark> to present</span>
+          <p class="org"><mark>[Company, location]</mark></p>
+          <ul>
+            <li><mark>[Scope: the budget, business units or regions you cover]</mark></li>
+            <li><mark>[Result: something you improved, and by how much]</mark></li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3><mark>[Previous job title]</mark></h3><span class="when"><mark>[Year]</mark> to <mark>[Year]</mark></span>
+          <p class="org"><mark>[Company, location]</mark></p>
+          <ul>
+            <li><mark>[Scope]</mark></li>
+            <li><mark>[Result]</mark></li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3><mark>[Articleship or first role]</mark></h3><span class="when"><mark>[Year]</mark> to <mark>[Year]</mark></span>
+          <p class="org"><mark>[Firm, location]</mark></p>
+          <ul>
+            <li><mark>[Audit, tax or advisory exposure]</mark></li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div>
+        <article class="case">
+          <h3><mark>[Project title, for example: Rebuilding the rolling forecast]</mark></h3>
+          <dl>
+            <dt>Situation</dt><dd><mark>[What was not working, and for whom]</mark></dd>
+            <dt>Approach</dt><dd><mark>[What you analysed or built]</mark></dd>
+            <dt>Outcome</dt><dd><mark>[What changed, using figures you are free to publish]</mark></dd>
+          </dl>
+        </article>
+        <article class="case">
+          <h3><mark>[Second project title]</mark></h3>
+          <dl>
+            <dt>Situation</dt><dd><mark>[Situation]</mark></dd>
+            <dt>Approach</dt><dd><mark>[Approach]</mark></dd>
+            <dt>Outcome</dt><dd><mark>[Outcome]</mark></dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="wrap">
+      <h2>Credentials</h2>
+      <table class="creds">
+        <tr><th scope="row">Chartered Accountant</th><td><mark>[Institute]</mark></td><td><mark>[Year]</mark></td></tr>
+        <tr><th scope="row"><mark>[Degree]</mark></th><td><mark>[University]</mark></td><td><mark>[Year]</mark></td></tr>
+        <tr><th scope="row">Tools</th><td colspan="2" style="text-align:left;white-space:normal"><mark>[For example: Excel, Power BI, SQL, your ERP and planning system]</mark></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl class="lines">
+        <!-- When filled in, use links:
+             <a href="mailto:you@example.com">you@example.com</a>
+             <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a> -->
+        <div><dt>Email</dt><dd><mark>[Personal email address]</mark></dd></div>
+        <div><dt>LinkedIn</dt><dd><mark>[LinkedIn profile link]</mark></dd></div>
+        <div><dt>Location</dt><dd><mark>[City, country]</mark></dd></div>
+      </dl>
+      <small>© 2026 Chitrank Maheshwari</small>
+    </div>
+  </section>
+</main>
+
+<script>
+  // Hide entries that still contain a placeholder, then any section left empty.
+  if (!new URLSearchParams(location.search).has('draft')) {
+    const entries = '.prose p, .job li, .job, .case, .creds tr, .lines div';
+    document.querySelectorAll(entries).forEach(el => {
+      if ([...el.querySelectorAll('mark')].some(m => !m.closest('[hidden]'))) el.hidden = true;
+    });
+    document.querySelectorAll('main section').forEach(section => {
+      const all = [...section.querySelectorAll(entries)];
+      if (!all.length || all.some(el => !el.closest('[hidden]'))) return;
+      // The contact section keeps its green band and copyright line as the footer.
+      if (section.id === 'contact') section.querySelectorAll('h2, dl').forEach(el => el.hidden = true);
+      else section.hidden = true;
+      const link = document.querySelector(`.bar a[href="#${section.id}"]`);
+      if (link) link.parentElement.hidden = true;
+    });
+  }
+
+  const bridge = document.getElementById('bridge');
+  const note = document.getElementById('note');
+  const resting = note.textContent;
+  const steps = bridge.querySelectorAll('.step');
+  const show = step => {
+    steps.forEach(s => s.classList.toggle('on', s === step));
+    bridge.classList.toggle('active', !!step);
+    note.textContent = step ? step.dataset.note : resting;
+  };
+  steps.forEach(step => {
+    step.addEventListener('pointerenter', () => show(step));
+    step.addEventListener('click', () => show(step));
+    step.addEventListener('focus', () => show(step));
+    step.addEventListener('blur', () => show(null));
+  });
+  bridge.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') show(null); });
+</script>
+</body>
+</html>
